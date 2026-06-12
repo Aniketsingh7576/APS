@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion | APS Trendy Trove</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="truck-icon">▣</span>
+      Free premium shipping on all orders above ₹999
+    </div>
+
+    <header class="site-header fashion-header">
+      <a class="brand" href="index.html" aria-label="APS Trendy Trove home">
+        <span class="brand-mark">APS</span>
+        <span class="brand-copy">
+          <strong>APS Trendy Trove</strong>
+          <small>Trendy Deals | Timeless Joys</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn" id="fashionSearchToggle" aria-label="Open search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+        </button>
+        <button class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.3-6 8-6s6.5 2 8 6"></path></svg>
+        </button>
+        <button class="icon-btn" id="fashionWishBtn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.5 5.8c-1.8-2.1-5-1.7-6.5.5L12 9l-2-2.7C8.5 4.1 5.3 3.7 3.5 5.8 1.3 8.3 2.4 12 5 14.2l7 5.8 7-5.8c2.6-2.2 3.7-5.9 1.5-8.4Z"></path></svg>
+          <span class="badge" id="fashionWishCount">0</span>
+        </button>
+        <button class="icon-btn cart-button" id="fashionCartToggle" aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.6 8H8L6 3H3"></path><circle cx="9" cy="20" r="1.6"></circle><circle cx="18" cy="20" r="1.6"></circle></svg>
+          <span class="badge" id="fashionCartCount">0</span>
+        </button>
+        <button class="hamburger" id="fashionMenuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="fashion-hero">
+        <div class="fashion-hero-copy">
+          <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="index.html#shop">Shop</a><span>›</span><b>Fashion</b></div>
+          <h1>Fashion</h1>
+          <p>Premium Quality. Trendy Styles.<br />Crafted for You.</p>
+          <a class="outline-gold" href="#fashionCatalog">Explore Collection</a>
+        </div>
+      </section>
+
+      <section class="fashion-shop" id="fashionCatalog">
+        <aside class="filter-panel">
+          <div class="filter-title">
+            <h2>Filters</h2>
+          </div>
+          <div class="filter-group">
+            <button class="filter-heading">Categories <span>+</span></button>
+            <label><input type="checkbox" value="T-Shirts" data-filter-check /> T-Shirts (45)</label>
+            <label><input type="checkbox" value="Hoodies" data-filter-check /> Hoodies (28)</label>
+            <label><input type="checkbox" value="Shirts" data-filter-check /> Shirts (18)</label>
+            <label><input type="checkbox" value="Jackets" data-filter-check /> Jackets (12)</label>
+            <label><input type="checkbox" value="Pants" data-filter-check /> Pants (15)</label>
+          </div>
+          <div class="filter-group">
+            <button class="filter-heading">Size <span>+</span></button>
+            <label><input type="checkbox" /> XS</label>
+            <label><input type="checkbox" /> S</label>
+            <label><input type="checkbox" /> M</label>
+            <label><input type="checkbox" /> L</label>
+            <label><input type="checkbox" /> XL</label>
+            <label><input type="checkbox" /> XXL</label>
+          </div>
+          <div class="filter-group">
+            <button class="filter-heading">Color <span>+</span></button>
+            <div class="swatches">
+              <span style="--swatch:#050505"></span><span style="--swatch:#fff"></span><span style="--swatch:#aaa"></span><span style="--swatch:#d4ad71"></span><span style="--swatch:#0a75bd"></span><span style="--swatch:#70104d"></span>
+            </div>
+          </div>
+          <div class="filter-group">
+            <button class="filter-heading">Price</button>
+            <div class="price-range"><span>₹299</span><span>₹2,999</span></div>
+            <input type="range" min="299" max="2999" value="2999" id="priceRange" />
+          </div>
+          <div class="filter-group">
+            <button class="filter-heading">Sort By</button>
+            <select id="fashionSidebarSort">
+              <option value="popular">Popular</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+          <button class="clear-filter" id="clearFilters">Clear All</button>
+        </aside>
+
+        <section class="catalog-area">
+          <div class="catalog-top">
+            <p id="resultCount">Showing 1-12 of 128 results</p>
+            <select id="fashionSort">
+              <option value="popular">Sort by: Popularity</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+          <div class="fashion-grid" id="fashionGrid"></div>
+          <div class="pagination">
+            <button class="active">1</button><button>2</button><button>3</button><button>...</button><button>11</button><button>Next →</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="fashion-benefits">
+        <article><span>▱</span><div><h3>Fast Shipping</h3><p>Quick and secure delivery at your doorstep</p></div></article>
+        <article><span>▣</span><div><h3>Secure Payment</h3><p>100% safe & encrypted payment</p></div></article>
+        <article><span>✦</span><div><h3>Premium Quality</h3><p>Carefully curated premium products</p></div></article>
+        <article><span>□</span><div><h3>Luxury Packaging</h3><p>Luxury packaging for a premium experience</p></div></article>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark large">APS</span>
+          <h3>APS Trendy Trove</h3>
+          <p>Your ultimate destination for luxury fashion, premium toys and lifestyle essentials. Curated with love.</p>
+          <div class="socials"><span>f</span><span>t</span><span>p</span></div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="index.html#categories">Categories</a><a href="index.html#new">New Arrivals</a><a href="index.html#best">Best Sellers</a><a href="index.html#about">About Us</a><a href="#contact">Contact Us</a>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <a href="#">Shipping Policy</a><a href="#">Return & Refund</a><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a><a href="#">FAQ's</a><a href="#">Track Order</a>
+        </div>
+        <div>
+          <h4>My Account</h4>
+          <a href="#">My Account</a><a href="#">Orders</a><a href="#">Wishlist</a><a href="#">Cart</a><a href="#">Checkout</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p>Subscribe to get updates on new arrivals and exclusive offers.</p>
+          <form class="newsletter" id="fashionNewsletter">
+            <input type="email" placeholder="Enter your email" required />
+            <button aria-label="Subscribe">›</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 APS Trendy Trove. All Rights Reserved.</span>
+        <span>VISA &nbsp; ●● &nbsp; Paytm &nbsp; RuPay &nbsp; UPI</span>
+      </div>
+    </footer>
+
+    <aside class="drawer" id="fashionCartDrawer" aria-hidden="true">
+      <div class="drawer-head">
+        <h2>Your Cart</h2>
+        <button class="icon-btn" id="fashionCloseCart" aria-label="Close cart">×</button>
+      </div>
+      <div class="drawer-items" id="fashionCartItems"></div>
+      <div class="cart-summary">
+        <p><span>Subtotal</span><strong id="fashionSubtotal">₹0</strong></p>
+        <p><span>Shipping</span><strong id="fashionShipping">₹0</strong></p>
+        <p class="total"><span>Total</span><strong id="fashionTotal">₹0</strong></p>
+      </div>
+      <button class="gold-btn full" id="fashionCheckout">Checkout</button>
+    </aside>
+    <div class="overlay" id="fashionOverlay"></div>
+
+    <div class="search-modal" id="fashionSearchModal" aria-hidden="true">
+      <div>
+        <button class="icon-btn close-search" id="fashionCloseSearch" aria-label="Close search">×</button>
+        <input id="fashionSearchInput" placeholder="Search fashion products..." />
+        <div id="fashionSearchResults"></div>
+      </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="fashion.js"></script>
+  </body>
+</html>

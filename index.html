@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APS Trendy Trove</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="truck-icon">▣</span>
+      Free premium shipping on all orders above ₹999
+    </div>
+
+    <header class="site-header" id="home">
+      <a class="brand" href="#home" aria-label="APS Trendy Trove home">
+        <span class="brand-mark">APS</span>
+        <span class="brand-copy">
+          <strong>APS Trendy Trove</strong>
+          <small>Trendy Deals | Timeless Joys</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active-link" href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#new">New Arrivals</a>
+        <a href="#best">Best Sellers</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Open search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+        </button>
+        <button class="icon-btn" id="accountBtn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.3-6 8-6s6.5 2 8 6"></path></svg>
+        </button>
+        <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.5 5.8c-1.8-2.1-5-1.7-6.5.5L12 9l-2-2.7C8.5 4.1 5.3 3.7 3.5 5.8 1.3 8.3 2.4 12 5 14.2l7 5.8 7-5.8c2.6-2.2 3.7-5.9 1.5-8.4Z"></path></svg>
+          <span class="badge" id="wishCount">0</span>
+        </button>
+        <button class="icon-btn cart-button" id="cartToggle" aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.6 8H8L6 3H3"></path><circle cx="9" cy="20" r="1.6"></circle><circle cx="18" cy="20" r="1.6"></circle></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p>Discover luxury. Own the trend.</p>
+          <h1>APS Trendy <span>Trove</span></h1>
+          <h2>Luxury Fashion. Premium Lifestyle.<br />Curated Exclusively For You.</h2>
+          <a class="gold-btn" href="#shop">Shop Now <span>›</span></a>
+          <div class="hero-tags">
+            <span>★ Premium Quality</span>
+            <span>Luxury Finish</span>
+            <span>Timeless Style</span>
+          </div>
+        </div>
+        <div class="hero-stage" aria-label="Luxury APS products">
+          <div class="model-card product-crop crop-shirt"></div>
+          <div class="bag product-crop crop-bag"></div>
+          <div class="toy product-crop crop-bear"></div>
+          <div class="watch product-crop crop-watch"></div>
+        </div>
+      </section>
+
+      <section class="section light" id="categories">
+        <div class="section-title">
+          <h2>Shop By Category</h2>
+          <span>★</span>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="section dark-band" id="new">
+        <div class="section-title light-title">
+          <h2>Featured Collections</h2>
+          <span>★</span>
+        </div>
+        <button class="slider-arrow prev" id="prevCollection" aria-label="Previous collection">‹</button>
+        <div class="collection-row" id="collectionRow"></div>
+        <button class="slider-arrow next" id="nextCollection" aria-label="Next collection">›</button>
+        <div class="dots" id="collectionDots"></div>
+      </section>
+
+      <section class="section light compact" id="about">
+        <div class="section-title">
+          <h2>Why Choose APS Trendy Trove?</h2>
+          <span>★</span>
+        </div>
+        <div class="benefit-grid">
+          <article><span>▱</span><h3>Fast Shipping</h3><p>Quick and secure delivery at your doorstep</p></article>
+          <article><span>▣</span><h3>Secure Payment</h3><p>100% safe and encrypted payment</p></article>
+          <article><span>✦</span><h3>Premium Quality</h3><p>Carefully curated premium products</p></article>
+          <article><span>□</span><h3>Luxury Packaging</h3><p>Luxury packaging for a premium experience</p></article>
+        </div>
+      </section>
+
+      <section class="section light shop-section" id="shop">
+        <div class="shop-heading">
+          <div class="section-title">
+            <h2 id="best">Best Sellers</h2>
+            <span>★</span>
+          </div>
+          <button class="outline-btn" id="viewAllBtn">View All</button>
+        </div>
+        <div class="shop-tools">
+          <div class="filter-pills" id="filterPills"></div>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <button class="black-btn" id="loadMoreBtn">Shop All Products</button>
+      </section>
+
+      <section class="section dark-band testimonials">
+        <div class="section-title light-title">
+          <h2>What Our Customers Say</h2>
+          <span>★</span>
+        </div>
+        <div class="testimonial-grid">
+          <article><strong>★★★★★</strong><p>“Exceptional quality and luxury packaging. APS Trendy Trove is my new favorite store!”</p><div><span>RS</span><small><b>Rohan Mehta</b>Verified Buyer</small></div></article>
+          <article><strong>★★★★★</strong><p>“Trendy, premium and worth every penny. Loved the shopping experience!”</p><div><span>AS</span><small><b>Ananya Sharma</b>Verified Buyer</small></div></article>
+          <article><strong>★★★★★</strong><p>“The product quality is amazing and delivery was super fast. Highly recommended!”</p><div><span>KV</span><small><b>Karan Verma</b>Verified Buyer</small></div></article>
+        </div>
+        <div class="dots"><span class="active"></span><span></span><span></span><span></span></div>
+      </section>
+
+      <section class="section light instagram">
+        <div class="section-title">
+          <h2>Follow Us On Instagram</h2>
+          <span>★</span>
+        </div>
+        <div class="insta-grid" id="instaGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark large">APS</span>
+          <h3>APS Trendy Trove</h3>
+          <p>Your ultimate destination for luxury fashion, premium toys and lifestyle essentials. Curated with love.</p>
+          <div class="socials"><span>f</span><span>t</span><span>p</span></div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#new">New Arrivals</a><a href="#best">Best Sellers</a><a href="#about">About Us</a><a href="#contact">Contact Us</a>
+        </div>
+        <div>
+          <h4>Customer Service</h4>
+          <a href="#">Shipping Policy</a><a href="#">Return & Refund</a><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a><a href="#">FAQ's</a><a href="#">Track Order</a>
+        </div>
+        <div>
+          <h4>My Account</h4>
+          <a href="#">My Account</a><a href="#">Orders</a><a href="#">Wishlist</a><a href="#">Cart</a><a href="#">Checkout</a>
+        </div>
+        <div>
+          <h4>Newsletter</h4>
+          <p>Subscribe to get updates on new arrivals and exclusive offers.</p>
+          <form class="newsletter" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button aria-label="Subscribe">›</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 APS Trendy Trove. All Rights Reserved.</span>
+        <span>VISA &nbsp; ●● &nbsp; Rupay &nbsp; UPI</span>
+      </div>
+    </footer>
+
+    <aside class="drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-head">
+        <h2>Your Cart</h2>
+        <button class="icon-btn" id="closeCart" aria-label="Close cart">×</button>
+      </div>
+      <div class="drawer-items" id="cartItems"></div>
+      <div class="coupon">
+        <input id="couponInput" placeholder="Coupon code" />
+        <button id="applyCoupon">Apply</button>
+      </div>
+      <div class="cart-summary">
+        <p><span>Subtotal</span><strong id="subtotal">₹0</strong></p>
+        <p><span>Discount</span><strong id="discount">₹0</strong></p>
+        <p><span>Shipping</span><strong id="shipping">₹0</strong></p>
+        <p class="total"><span>Total</span><strong id="total">₹0</strong></p>
+      </div>
+      <button class="gold-btn full" id="checkoutBtn">Checkout</button>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="search-modal" id="searchModal" aria-hidden="true">
+      <div>
+        <button class="icon-btn close-search" id="closeSearch" aria-label="Close search">×</button>
+        <input id="searchInput" placeholder="Search fashion, toys, lifestyle..." />
+        <div id="searchResults"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
